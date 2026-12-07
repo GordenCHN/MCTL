@@ -5,7 +5,7 @@
 如果你发现安全问题（例如翻译管线被恶意 mod 语言文件触发崩溃、路径穿越、任意文件写入），
 请不要直接开公开 issue，改为通过以下方式私下联系：
 
-- 邮箱：`gaozhongbo321@gmail.com`（开源时替换成你的邮箱）
+- 邮箱：`gaozhongbo321@gmail.com`
 - 或在 GitHub 上使用 **Security → Report a vulnerability**（私密安全公告）
 
 我会在 7 天内确认并给出处理计划。
