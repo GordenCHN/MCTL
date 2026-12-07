@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 运行时数据（每个人本地生成，不入库）----
+config.json
+data/
+output/
+logs/
+*.log
+
+# ---- 大文件：模型与推理引擎（不入库，见 README 的“获取模型/引擎”）----
+models/
+runtime/
+*.gguf
+
+# ---- 构建产物与安装包 ----
+build/out/
+dist/
+.build/
+*.msix
+*.zip
+
+# ---- 开发用截图（仓库里只保留 docs/images 下的展示图）----
+.screenshots/
+
+# ---- 证书/密钥（绝对不要入库）----
+*.pfx
+*.cer
+*.pvk
+*.p12
